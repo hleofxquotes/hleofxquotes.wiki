@@ -1,5 +1,6 @@
 ### Download
   * [sunriise-crypt-0.0.1-SNAPSHOT-exec.jar](https://github.com/hung-le/sunriise2-misc/blob/master/out/sunriise-crypt-0.0.1-SNAPSHOT-exec.jar)
+  * Then click on 'View Raw'
 
 ### Prerequisite
 Java 1.8 and above (see: [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
