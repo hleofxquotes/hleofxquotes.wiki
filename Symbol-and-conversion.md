@@ -20,7 +20,7 @@ If same, we are good.
 
 If not the same, we need to remember that so that when we export the data we will use your application symbol instead of the quoteSourceSymbol. 
 
-### Use case:
+### Use case
 1. You have MPO (Midstates Petroleum Company Inc) in your application
 1. For FT quote source, you need to use MPO:NYQ to get the right price
 1. You will need to specify MPO/MPO:NYQ. This reads symbol -> quoteSourceSymbol
@@ -46,7 +46,15 @@ The full symbol syntax is symbol/quoteSourceSymbol/quoteSourceCurrency/baseCurre
    * quoteSourceCurrency: USD
    * baseCurrency: GBP
 
-### Default value:
+### Common problems
+* No result. Check the 'Not Found Prices' tab. If your quote ends there, use quote source web site to check for valid symbol
+   * Yahoo: https://finance.yahoo.com/
+   * FT: https://markets.ft.com/data/search?query=&country=&assetClass=
+* Got result but price in my app does not update. Check to see if the symbol in 'Converted Prices' match the symbol you have in your app
+* Got result but price imported is wrong. Check price in 'Converted Prices' to make sure that it has the right currency. If not check to see if the tool 'Default currency' matched your base currency.
+* Got result but price imported is wrong part #2. Check price in 'Converted Prices' to make sure that it has the right value. Is there a exchange rate available? if no exchange rate available, make sure to to add a currency symbol such as 'USDGBP'
+ 
+### Default value
 * If you don't specify the base currency for the symbol, we will use the tool's 'Default currency'
 * If we need to convert currency and there is no exchange rate, we will use exchange rate of 1
 
