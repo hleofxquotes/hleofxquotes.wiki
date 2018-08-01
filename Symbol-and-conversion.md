@@ -14,7 +14,7 @@ USDGBP
 
 If we need to convert and there is no exchange rate available, we will default 1 which in all likely hood is NOT what you want.
 
-Next, we need to figure out if the symbol used to sent to the quote server (hence quoteSourceSymbol) is the same as that of you application.
+Next, we need to figure out if the symbol used to send to the quote server (hence quoteSourceSymbol) is the same as that of you application.
 
 If same, we are good.
 
