@@ -29,5 +29,5 @@ If not the same, we need to remember that so that when we export the data we wil
 1. Compare the value between tab 'Quote Source Prices' and 'Converted Prices' to see the affect of symbol vs quoteSourceSymbol and quoteSoureCurrency vs baseCurrency
 
 ### Default value:
-* If you don't specify that base currency for the symbol, we will use the tool's 'Default curency'
+* If you don't specify the base currency for the symbol, we will use the tool's 'Default currency'
 * If we need to convert currency and there is no exchange rate, we will use exchange rate of 1
