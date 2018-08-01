@@ -2,7 +2,7 @@ After you specify as symbol such as IBM and click on 'Update prices', here is wh
 
 We will ask for the quote server for current quote info for IBM. At this point, the quote server can say 'Yes, I have the data' or 'No, I don't have the data'
 
-If 'No, I don't have the data', the symbol will end up in the 'Not found prices' tab
+If 'No, I don't have the data', the symbol will end up in the 'Not found prices' tab. See also [Common problems](https://github.com/hleofxquotes/hleofxquotes/wiki/Symbol-and-conversion#common-problems)
 
 If 'Yes, I have the data', we will check to see
    * If we need to convert the quote price to your base currency. In this context, your 'base currency' is the value of the 'Default currency' in the tool. SO (THIS IS VERY IMPORTANT), make sure that you have set the value of 'Default currency' in hleofxquotes to match your base currency.
