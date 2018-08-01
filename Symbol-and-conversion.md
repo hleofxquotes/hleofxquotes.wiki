@@ -18,7 +18,7 @@ Next, we need to figure out if the symbol used to send to the quote server (henc
 
 If same, we are good.
 
-If not the same, we need to remember that so that when we export that data we will use your application symbol instead of the quoteSourceSymbol. 
+If not the same, we need to remember that so that when we export the data we will use your application symbol instead of the quoteSourceSymbol. 
 
 Use case:
 1. You have MPO (Midstates Petroleum Company Inc) in your application
