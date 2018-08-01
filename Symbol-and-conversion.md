@@ -1,0 +1,29 @@
+After you specify as symbol such as IBM and click on 'Update prices', here is what happens under the hood
+
+We will ask for the quote server for current quote info for IBM. At this point, the quote server can say 'Yes, I have the data' or 'No, I don't have the data'
+
+If 'No, I don't have the data', the symbol will end up in the 'Not found prices' tab
+
+If 'Yes, I have the data', we will check to see
+   * If we need to convert the quote price to your base currency. In this context, your 'base currency' is the value of the 'Default currency' in the tool. SO (THIS IS VERY IMPORTANT), make sure that you have set the value of 'Default currency' in hleofxquotes to match your base currency.
+   * If we need to convert to your base currency, do we have the the exchange rate? You can help out by specifying the exchange rate symbol in the list of symbols. For example, your base rate is GBP and Yahoo has IBM quote in USD, you want to do something like this
+````
+IBM
+USDGBP
+````
+
+If we need to convert and there is no exchange rate available, we will default 1 which in all likely hood is NOT what you want.
+
+Next, we need to figure out if the symbol used to sent to the quote server (hence quoteSourceSymbol) is the same as that of you application.
+
+If same, we are good.
+
+If not the same, we need to remember that so that when we export that data we will use your application symbol instead of the quoteSourceSymbol. 
+
+Use case:
+1. You have MPO (Midstates Petroleum Company Inc) in your application
+1. For FT quote source, you need to use MPO:NYQ to get the right price
+1. You will need to specify MPO/MPO:NYQ. This reads symbol -> quoteSourceSymbol
+1. But wait, FT is return quote value for MPO:NYQ is USD and my base currency is GBP. No problem, just extend the symbol so  MPO/MPO:NYQ/USD/GBP. This reads symbol -> quoteSourceSymbol -> quoteSourceCurrency -> baseCurrency
+1. You are almost there, the one thing missing is that there is NO exchange rate. No problem, just add `USDGBP'
+1. Compare the value between tab 'Quote Source Prices' and 'Converted Prices' to see the affect of symbol vs quoteSourceSymbol and quoteSoureCurrency vs baseCurrency
