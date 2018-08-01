@@ -1,1 +1,2 @@
-Welcome to the hleofxquotes wiki!
+* To download latest version [go here](https://github.com/hleofxquotes/hleofxquotes/tree/master/dist)
+* Moneydance specific documentation is in [MD doc](https://github.com/hleofxquotes/hleofxquotes/tree/master/dist/md)
