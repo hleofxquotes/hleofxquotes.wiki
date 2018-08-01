@@ -20,10 +20,14 @@ If same, we are good.
 
 If not the same, we need to remember that so that when we export the data we will use your application symbol instead of the quoteSourceSymbol. 
 
-Use case:
+### Use case:
 1. You have MPO (Midstates Petroleum Company Inc) in your application
 1. For FT quote source, you need to use MPO:NYQ to get the right price
 1. You will need to specify MPO/MPO:NYQ. This reads symbol -> quoteSourceSymbol
 1. But wait, FT is return quote value for MPO:NYQ is USD and my base currency is GBP. No problem, just extend the symbol to  MPO/MPO:NYQ/USD/GBP. This reads symbol -> quoteSourceSymbol -> quoteSourceCurrency -> baseCurrency
 1. You are almost there, the one thing missing is that there is NO exchange rate. No problem, just add `USDGBP'
 1. Compare the value between tab 'Quote Source Prices' and 'Converted Prices' to see the affect of symbol vs quoteSourceSymbol and quoteSoureCurrency vs baseCurrency
+
+### Default value:
+* If you don't specify that base currency for the symbol, we will use the tool's 'Default curency'
+* If we need to convert currency and there is no exchange rate, we will use exchange rate of 1
